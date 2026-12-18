@@ -1,0 +1,206 @@
+{
+  "above-the-clouds": {
+    "thumbnail": "/thumbs/above-the-clouds.webp"
+  },
+  "bengal-monsoon": {
+    "thumbnail": "/thumbs/bengal-monsoon.webp"
+  },
+  "countryside-road-trip": {
+    "thumbnail": "/thumbs/countryside-road-trip.webp"
+  },
+  "coxs-bazar": {
+    "thumbnail": "/thumbs/coxs-bazar.webp"
+  },
+  "desert-campfire": {
+    "thumbnail": "/thumbs/desert-campfire.webp"
+  },
+  "dhaka-rain": {
+    "thumbnail": "/thumbs/dhaka-rain.webp"
+  },
+  "forest-cabin": {
+    "thumbnail": "/thumbs/forest-cabin.webp",
+    "video": [
+      {
+        "time": "dusk",
+        "durationSec": 20,
+        "sources": [
+          {
+            "quality": "720p",
+            "src": "/media/scenes/forest-cabin/720p.webm",
+            "type": "video/webm; codecs=\"vp9\"",
+            "bytes": 117214,
+            "sha256": "a493b04d374760f0fd02962268d6fc0bcc059d2b83b326396c5531ffd0dc9509"
+          },
+          {
+            "quality": "720p",
+            "src": "/media/scenes/forest-cabin/720p.mp4",
+            "type": "video/mp4; codecs=\"avc1.4d401f\"",
+            "bytes": 193550,
+            "sha256": "7917c45f41da0be6f074179d4ca7c49e02e0bb06bd4185743c905efbfa69e9e3"
+          },
+          {
+            "quality": "480p",
+            "src": "/media/scenes/forest-cabin/480p.webm",
+            "type": "video/webm; codecs=\"vp9\"",
+            "bytes": 70216,
+            "sha256": "f8c8258c8c0108ee9466ddfe465ce38670481a63d36ebd2fdd46acdc3cc08cfd"
+          },
+          {
+            "quality": "480p",
+            "src": "/media/scenes/forest-cabin/480p.mp4",
+            "type": "video/mp4; codecs=\"avc1.4d401e\"",
+            "bytes": 113648,
+            "sha256": "ee9cc9a57adc4e460d58429f5ec50318ce51538dfe4769ed11c66338d07f8764"
+          }
+        ]
+      }
+    ]
+  },
+  "midnight-library": {
+    "thumbnail": "/thumbs/midnight-library.webp"
+  },
+  "midnight-tokyo": {
+    "thumbnail": "/thumbs/midnight-tokyo.webp",
+    "video": [
+      {
+        "time": "night",
+        "durationSec": 20,
+        "sources": [
+          {
+            "quality": "720p",
+            "src": "/media/scenes/midnight-tokyo/720p.webm",
+            "type": "video/webm; codecs=\"vp9\"",
+            "bytes": 469472,
+            "sha256": "1bad43e546065570dbe13a7dda3997b2b9631661c62437b5fc41c0c6287e0ff9"
+          },
+          {
+            "quality": "720p",
+            "src": "/media/scenes/midnight-tokyo/720p.mp4",
+            "type": "video/mp4; codecs=\"avc1.4d401f\"",
+            "bytes": 581005,
+            "sha256": "c51c5d8def62940665f860d217733e505c6dac0580728df9bc979ad59f395043"
+          },
+          {
+            "quality": "480p",
+            "src": "/media/scenes/midnight-tokyo/480p.webm",
+            "type": "video/webm; codecs=\"vp9\"",
+            "bytes": 299594,
+            "sha256": "b26b80961c290aa5f2376b3255a577f03762b48cf7ba146bb51c6ea5206ec39e"
+          },
+          {
+            "quality": "480p",
+            "src": "/media/scenes/midnight-tokyo/480p.mp4",
+            "type": "video/mp4; codecs=\"avc1.4d401e\"",
+            "bytes": 365491,
+            "sha256": "15d0782cf70d9cfa1e83c089cf07e37d4cf1e5473b791b55953e37253134f1cd"
+          }
+        ]
+      }
+    ]
+  },
+  "ocean-retreat": {
+    "thumbnail": "/thumbs/ocean-retreat.webp",
+    "video": [
+      {
+        "time": "dusk",
+        "durationSec": 20,
+        "sources": [
+          {
+            "quality": "720p",
+            "src": "/media/scenes/ocean-retreat/720p.webm",
+            "type": "video/webm; codecs=\"vp9\"",
+            "bytes": 807753,
+            "sha256": "9528803eac747cf45f13828a21eeabb4a2b9cb3a67534d189817750dc2aac3e8"
+          },
+          {
+            "quality": "720p",
+            "src": "/media/scenes/ocean-retreat/720p.mp4",
+            "type": "video/mp4; codecs=\"avc1.4d401f\"",
+            "bytes": 887865,
+            "sha256": "895e9dfb66cfa0b31fddf04ae21f465bfcd014ca26f59e4049bfc3f553e00641"
+          },
+          {
+            "quality": "480p",
+            "src": "/media/scenes/ocean-retreat/480p.webm",
+            "type": "video/webm; codecs=\"vp9\"",
+            "bytes": 358973,
+            "sha256": "916b921f4b522e8c80a9874ecae9a5936642b13056458fc88bb9cd8862e0aa4d"
+          },
+          {
+            "quality": "480p",
+            "src": "/media/scenes/ocean-retreat/480p.mp4",
+            "type": "video/mp4; codecs=\"avc1.4d401e\"",
+            "bytes": 426810,
+            "sha256": "37b0a9cbf4f1fa533f518f3011a69aa96e0cd96e522483a61a1ce7f0626808c3"
+          }
+        ]
+      }
+    ]
+  },
+  "padma-river": {
+    "thumbnail": "/thumbs/padma-river.webp"
+  },
+  "rainy-coffee-shop": {
+    "thumbnail": "/thumbs/rainy-coffee-shop.webp"
+  },
+  "rainy-train-journey": {
+    "thumbnail": "/thumbs/rainy-train-journey.webp",
+    "video": [
+      {
+        "time": "night",
+        "durationSec": 20,
+        "sources": [
+          {
+            "quality": "720p",
+            "src": "/media/scenes/rainy-train-journey/720p.webm",
+            "type": "video/webm; codecs=\"vp9\"",
+            "bytes": 412327,
+            "sha256": "74071e9f70df16a1d67a315763c996f0a0d70ac6ab42074e911543156d4c6e06"
+          },
+          {
+            "quality": "720p",
+            "src": "/media/scenes/rainy-train-journey/720p.mp4",
+            "type": "video/mp4; codecs=\"avc1.4d401f\"",
+            "bytes": 702592,
+            "sha256": "5cf9a0018ad8683b3aa276860e7d410c75716b849ce33f4aace0b22b1aa2a683"
+          },
+          {
+            "quality": "480p",
+            "src": "/media/scenes/rainy-train-journey/480p.webm",
+            "type": "video/webm; codecs=\"vp9\"",
+            "bytes": 245888,
+            "sha256": "4a8070f5e2fe553bbac580e5f77cdd0152f906ddae9e1318e5d632b85bc3fca3"
+          },
+          {
+            "quality": "480p",
+            "src": "/media/scenes/rainy-train-journey/480p.mp4",
+            "type": "video/mp4; codecs=\"avc1.4d401e\"",
+            "bytes": 394014,
+            "sha256": "6340ebd4e3013ae065c5a423d7d5eec4486ee6efcfdda9533d06771bb40b56f2"
+          }
+        ]
+      }
+    ]
+  },
+  "rural-night": {
+    "thumbnail": "/thumbs/rural-night.webp"
+  },
+  "snowy-mountain-cottage": {
+    "thumbnail": "/thumbs/snowy-mountain-cottage.webp"
+  },
+  "space-station": {
+    "thumbnail": "/thumbs/space-station.webp"
+  },
+  "sreemangal-tea-gardens": {
+    "thumbnail": "/thumbs/sreemangal-tea-gardens.webp"
+  },
+  "underwater-world": {
+    "thumbnail": "/thumbs/underwater-world.webp"
+  },
+  "village-train-journey": {
+    "thumbnail": "/thumbs/village-train-journey.webp"
+  },
+  "winter-morning": {
+    "thumbnail": "/thumbs/winter-morning.webp"
+  }
+}
