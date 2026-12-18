@@ -147,13 +147,21 @@ function Player({ sceneId }: { sceneId: string }) {
   // Sleep dimming.
   const sleepDim = sleep.endsAt && sleep.startedAt && sleep.dim ? sleepDimFactor(now, sleep.startedAt, sleep.endsAt) : 1;
 
+  // Router updates render asynchronously, so quick repeated presses step from
+  // the scene we last asked for rather than the one still on screen.
+  const target = useRef(sceneId);
+  useEffect(() => {
+    target.current = sceneId;
+  }, [sceneId]);
   const go = useCallback(
     (dir: 1 | -1) => {
-      const idx = all.findIndex((s) => s.id === sceneId);
+      const idx = all.findIndex((s) => s.id === target.current);
       const next = all[(idx + dir + all.length) % all.length];
-      if (next) navigate(`/play/${next.id}`, { replace: true });
+      if (!next) return;
+      target.current = next.id;
+      navigate(`/play/${next.id}`, { replace: true });
     },
-    [all, sceneId, navigate],
+    [all, navigate],
   );
 
   const onLightning = useCallback((power: number) => {
@@ -172,7 +180,15 @@ function Player({ sceneId }: { sceneId: string }) {
   useEffect(() => {
     if (!settings.shortcuts) return;
     const onKey = (e: KeyboardEvent) => {
-      if (e.defaultPrevented || e.metaKey || e.ctrlKey || e.altKey || isTypingTarget(e.target)) return;
+      if (e.defaultPrevented || e.metaKey || e.ctrlKey || e.altKey) return;
+      if (isTypingTarget(e.target)) {
+        // Escape still closes the panel you're typing in; other keys are text.
+        if (e.key === 'Escape') {
+          (e.target as HTMLElement).blur();
+          setPanel(null);
+        }
+        return;
+      }
       switch (e.key) {
         case ' ':
         case 'k':
@@ -246,6 +262,7 @@ function Player({ sceneId }: { sceneId: string }) {
       }}
       data-testid="player"
       data-audio={engine.state}
+      data-controls={visible ? 'shown' : 'hidden'}
       data-source={source?.kind}
     >
       {loaded && (
@@ -336,7 +353,9 @@ function Player({ sceneId }: { sceneId: string }) {
             <EyeOff size={19} />
           </IconButton>
         </div>
-        <nav aria-label="Modes" className="scrollbar-none mt-3 flex justify-start gap-1 overflow-x-auto md:justify-center">
+        <nav aria-label="Modes" className="scrollbar-none mt-3 flex overflow-x-auto md:justify-center">
+          {/* A glass pill keeps the labels legible over a bright sky or sun. */}
+          <div className="stage-glass inline-flex shrink-0 gap-0.5 rounded-full p-1">
           {modes.map((m) => (
             <button
               key={m.id}
@@ -348,6 +367,7 @@ function Player({ sceneId }: { sceneId: string }) {
               {m.label}
             </button>
           ))}
+          </div>
         </nav>
       </header>
 

@@ -204,3 +204,11 @@ input[type='range'].we-range:disabled {
   animation-duration: 0.01ms !important;
   transition-duration: 0.01ms !important;
 }
+
+/* On phones a panel is a bottom sheet over the controls: make it solid enough
+   that the player bar doesn't show through. */
+@media (max-width: 767px) {
+  .stage-sheet {
+    background: rgb(16 15 13 / 0.96);
+  }
+}

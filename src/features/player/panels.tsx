@@ -27,7 +27,7 @@ export function PanelShell({ title, onClose, children, id }: { title: string; on
       role="dialog"
       aria-modal="false"
       aria-labelledby={`${id}-title`}
-      className="stage-glass animate-in pointer-events-auto fixed inset-x-0 bottom-0 z-40 max-h-[78dvh] overflow-y-auto rounded-t-3xl px-5 pb-[max(env(safe-area-inset-bottom),20px)] pt-3 md:absolute md:inset-x-auto md:bottom-28 md:right-6 md:w-[400px] md:max-h-[68vh] md:rounded-3xl md:pb-5"
+      className="stage-glass stage-sheet animate-in pointer-events-auto fixed inset-x-0 bottom-0 z-40 max-h-[78dvh] overflow-y-auto rounded-t-3xl px-5 pb-[max(env(safe-area-inset-bottom),20px)] pt-3 md:absolute md:inset-x-auto md:bottom-28 md:right-6 md:w-[400px] md:max-h-[68vh] md:rounded-3xl md:pb-5"
       onPointerDown={(e) => e.stopPropagation()}
     >
       <div className="mx-auto mb-2 h-1 w-10 rounded-full bg-white/20 md:hidden" aria-hidden />

@@ -328,7 +328,7 @@ export function SettingsPage() {
         </Section>
 
         <Section id="accessibility" title="Accessibility" intro="Motion and flashing effects.">
-          <Row label="Motion" hint="Reduced motion slows rain, stops parallax and drifting, and removes crossfades.">
+          <Row label="Motion" hint="Reduced motion slows rain, scenery and drifting effects to about a third, removes crossfades, and turns lightning off.">
             <Segmented<MotionPref>
               label="Motion"
               value={s.motion}

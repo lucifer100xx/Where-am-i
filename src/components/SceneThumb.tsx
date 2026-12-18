@@ -59,7 +59,8 @@ export function SceneThumb({ scene, className, eager }: { scene: SceneDefinition
   }, [failed, procedural, scene]);
 
   return (
-    <div className={cn('relative overflow-hidden bg-surface', className)}>
+    // Callers may position it absolutely; only default to relative otherwise.
+    <div className={cn(/\b(absolute|fixed)\b/.test(className ?? '') ? null : 'relative', 'overflow-hidden bg-surface', className)}>
       {src && !failed && (
         <img
           src={src}
