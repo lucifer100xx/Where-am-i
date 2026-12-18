@@ -48,4 +48,4 @@ npm run media:icons
 - `src/features` – pages (explore, player, modes, collection, builder, settings)
 - `src/store` – persisted state
 
-Progress, decisions and remaining work are in [PROGRESS.md](PROGRESS.md).
+Progress, decisions and remaining work are in [PROGRESS.md](PROGRESS.md). Media sources are in [public/media/ATTRIBUTION.md](public/media/ATTRIBUTION.md), and the Android and Windows plan is in [docs/ROADMAP.md](docs/ROADMAP.md).

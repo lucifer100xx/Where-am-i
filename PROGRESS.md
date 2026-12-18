@@ -4,7 +4,7 @@ Last updated: 2026-12-18
 
 ## Status
 
-Phases 0–6 are done and verified: typecheck, production build, 65 unit tests and 24 end-to-end tests (desktop and mobile) pass. Phase 7 (native packaging) is a plan only: nothing native is built or claimed.
+Phases 0–6 are done and verified: typecheck, production build, 65 unit tests and 24 end-to-end tests (desktop and mobile) pass. Phase 7 is written up as a platform plan in [docs/ROADMAP.md](docs/ROADMAP.md); nothing native is built or claimed.
 
 ## Completed
 
@@ -17,6 +17,7 @@ Phases 0–6 are done and verified: typecheck, production build, 65 unit tests a
 - **Offline:** installable PWA with a precached app shell. Per-scene downloads use 1 MiB range requests and are resumable. Each file is SHA-256 verified before it counts as downloaded, then stored in Cache Storage. Startup re-checks the cache. Quota checks, storage view, persistence request, clear cache.
 - **Media:** `scripts/render-media.mjs` renders thumbnails (all scenes) and VP9 and H.264 loops at 480p and 720p (4 starter scenes, 6.3 MB total) from the engine itself, and writes sizes and hashes to `src/data/media-index.json`. `scripts/gen-icons.mjs` makes the PWA icons.
 - **Customization:** scene builder (your image or video, up to 4 audio files, effects, tone, thumbnail). Files are validated by decoding them and stored only in IndexedDB. Config export/import, edit and delete with blob cleanup. Collection page, settings, preferences backup with zod validation.
+- **Docs:** README (install, test, deploy), `public/media/ATTRIBUTION.md` (every asset is original; fonts are OFL), `docs/ROADMAP.md` (Capacitor and Tauri plan).
 - **Tests:** Vitest covers DSP loops and determinism, pomodoro, download manager (fake server and cache), manifest and media hashes, backup schemas and utilities. Playwright covers explore, player, shortcuts, auto-hide, mixer, focus timer, journey, offline playback, builder, settings, mobile sheets, and axe WCAG A/AA scans.
 
 ## Problems found and fixed during verification
@@ -41,6 +42,6 @@ Phases 0–6 are done and verified: typecheck, production build, 65 unit tests a
 
 ## Remaining work
 
-- Phase 7: Capacitor (Android) and Tauri (Windows) packaging. Live wallpaper and background audio are not implemented and must not be claimed until built and tested on device.
+- Phase 7 build-out: Capacitor (Android) and Tauri (Windows) shells, following docs/ROADMAP.md. Live wallpaper and background audio are not implemented and must not be claimed until built and tested on device.
 - Optional: 1080p loops, more video-backed scenes, Firefox and Safari e2e runs (only Chromium is tested here).
 - Possible: a vendor chunk split. The main bundle is 351 kB (113 kB gzip).
